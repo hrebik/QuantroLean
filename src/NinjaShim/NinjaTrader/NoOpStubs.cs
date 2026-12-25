@@ -52,5 +52,10 @@ namespace NinjaTrader.Custom
       public const string WilliamsPercentR          = "Williams %R";
       public const string NinjaScriptIndicatorUpper = "Upper";
       public const string NinjaScriptIndicatorLower = "Lower";
+      // NT8 8.1.8: @MAX.cs / @MIN.cs
+      public const string NinjaScriptIndicatorDescriptionMAX = "Maximum";
+      public const string NinjaScriptIndicatorNameMAX = "MAX";
+      public const string NinjaScriptIndicatorDescriptionMIN = "Minimum";
+      public const string NinjaScriptIndicatorNameMIN = "MIN";
    }
 }

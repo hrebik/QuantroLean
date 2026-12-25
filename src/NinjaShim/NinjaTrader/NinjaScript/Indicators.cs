@@ -412,7 +412,14 @@ namespace NinjaTrader.NinjaScript.Indicators
          : base(f, () => o.Close.Count, i => o.Close.IsValidDataPoint(i)) { }
    }
 
-   public class Resource { }
+   public class Resource
+   {
+      // NT8 8.1.8: @MAX.cs / @MIN.cs
+      public const string NinjaScriptIndicatorDescriptionMAX = "Maximum";
+      public const string NinjaScriptIndicatorNameMAX = "MAX";
+      public const string NinjaScriptIndicatorDescriptionMIN = "Minimum";
+      public const string NinjaScriptIndicatorNameMIN = "MIN";
+   }
 
    namespace Custom
    {
